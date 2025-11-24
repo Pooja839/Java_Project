@@ -1,0 +1,27 @@
+package HW;
+
+public class test {
+
+	public static void main(String[] args) {
+		
+		System.out.println("Hello World!");
+		
+		System.out.print("Hello World!!"); //print the output on same line 
+		
+		
+		int a =10;
+		
+		System.out.println(a);
+		
+		a= 50;
+		
+		System.out.println(a);
+		
+		String name ="Pooja";
+		
+		System.out.println(name);
+		
+
+	}
+
+}
